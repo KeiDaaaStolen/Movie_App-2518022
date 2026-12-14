@@ -1,0 +1,9 @@
+.card-overview {
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-line-clamp: 4;
+  line-clamp: 4;
+  -webkit-box-orient: vertical;
+}
+.movie-card { transition: transform 0.2s; }
+.movie-card:hover { transform: translateY(-4px); }
